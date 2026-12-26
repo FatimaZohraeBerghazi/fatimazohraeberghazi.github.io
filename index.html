@@ -1,0 +1,424 @@
+<!DOCTYPE html>
+<html lang="fr" dir="ltr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light dark">
+
+  <title data-i18n="meta.title">Fatima Zohrae Berghazi — Portfolio</title>
+  <meta name="description" content="Portfolio de Fatima Zohrae Berghazi — AI, Data &amp; Ingénierie Digitale." data-i18n-attr="content:meta.description">
+  <meta name="author" content="Fatima Zohrae Berghazi">
+
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="fr_FR">
+  <meta property="og:title" content="Fatima Zohrae Berghazi — Portfolio">
+  <meta property="og:description" content="Portfolio de Fatima Zohrae Berghazi — AI, Data &amp; Ingénierie Digitale.">
+
+  <link rel="icon" href="assets/images/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/script.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#contenu" data-i18n="a11y.skip">Aller au contenu</a>
+
+  <!-- En-tête -->
+  <header class="topbar">
+    <div class="wrap nav">
+      <a class="brand" href="#home"><span dir="ltr">FATIMA ZOHRAE BERGHAZI<span class="brand-dot">.</span></span></a>
+
+      <nav class="navlinks" id="navlinks" aria-label="Navigation principale" data-i18n-attr="aria-label:a11y.nav">
+        <a href="#parcours" data-i18n="nav.education">Parcours</a>
+        <a href="#experiences" data-i18n="nav.experience">Expériences</a>
+        <a href="#projets" data-i18n="nav.projects">Projets</a>
+        <a href="#competences" data-i18n="nav.skills">Compétences</a>
+        <a href="#contact" data-i18n="nav.contact">Contact</a>
+      </nav>
+
+      <div class="tools">
+        <button class="toolbtn" type="button" data-lang="fr" lang="fr" aria-label="FR – Français" aria-pressed="true">FR</button>
+        <button class="toolbtn" type="button" data-lang="en" lang="en" aria-label="EN – English" aria-pressed="false">EN</button>
+        <button class="toolbtn" type="button" data-lang="ar" lang="ar" aria-label="AR – العربية" aria-pressed="false">AR</button>
+        <button class="toolbtn" type="button" id="themeBtn" aria-label="Thème sombre" aria-pressed="false" data-i18n-attr="aria-label:a11y.darkTheme">☾</button>
+        <button class="toolbtn menu-btn" type="button" id="menuBtn" aria-label="Menu" aria-controls="navlinks" aria-expanded="false" data-i18n-attr="aria-label:a11y.menu">☰</button>
+      </div>
+    </div>
+  </header>
+
+  <main id="contenu" tabindex="-1">
+    <!-- Accueil -->
+    <section class="wrap hero" id="home" aria-labelledby="home-title">
+      <div>
+        <p class="eyebrow"><span data-i18n="hero.role">AI, Data &amp; Ingénierie Digitale</span></p>
+        <h1 id="home-title">
+          <span dir="ltr">Fatima Zohrae</span><br>
+          <span class="accent" dir="ltr">Berghazi.</span>
+        </h1>
+        <p class="intro">
+          <span data-i18n="hero.introStart">J’étudie l’ingénierie digitale et l’intelligence artificielle à</span>
+          <strong>SUPTECH-SANTÉ</strong>
+          <span data-i18n="hero.introEnd">(Mohammedia). Je m’intéresse aux applications de l’intelligence artificielle, à l’analyse des données et à la conception de solutions numériques répondant à des problématiques concrètes, dans la santé comme dans d’autres secteurs.</span>
+        </p>
+
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#contact"><span data-i18n="hero.contact">Me contacter</span> <span aria-hidden="true">↗</span></a>
+          <a class="btn btn-secondary" href="#projets"><span data-i18n="hero.projects">Découvrir mes projets</span> <span aria-hidden="true">↓</span></a>
+          <a class="btn btn-secondary" href="assets/cv/cv-fatima-zohrae-berghazi-fr.pdf" hreflang="fr" download><span data-i18n="hero.cvFr">Télécharger mon CV (FR)</span> <span aria-hidden="true">↓</span></a>
+          <a class="btn btn-secondary" href="assets/cv/cv-fatima-zohrae-berghazi-en.pdf" hreflang="en" download><span data-i18n="hero.cvEn">Télécharger mon CV (EN)</span> <span aria-hidden="true">↓</span></a>
+        </div>
+
+        <div class="socials">
+          <a href="mailto:berghazifatimazohrae@gmail.com" data-i18n="contact.email">Email</a>
+          <a href="https://www.linkedin.com/in/fatima-zohrae-berghazi-2354ba2aa/" target="_blank" rel="noopener">LinkedIn <span aria-hidden="true">↗</span></a>
+          <a href="https://github.com/FatimaZohraeBerghazi" target="_blank" rel="noopener">GitHub <span aria-hidden="true">↗</span></a>
+        </div>
+      </div>
+
+      <div class="portrait-wrap">
+        <img class="portrait" src="assets/images/portrait.webp" width="694" height="875" fetchpriority="high" alt="Portrait professionnel de Fatima Zohrae Berghazi" data-i18n-attr="alt:hero.portraitAlt">
+        <p class="photo-note"><strong>SUPTECH-SANTÉ</strong> <span data-i18n="hero.location">Mohammedia · Maroc</span></p>
+      </div>
+    </section>
+
+    <div class="wrap">
+      <div class="stage-banner">
+        <div>
+          <strong data-i18n="internship.title">À la recherche d’un stage PFA</strong>
+          <p data-i18n="internship.details">Stage de deux mois · Disponibilité entre juin et septembre 2027</p>
+        </div>
+        <a class="stage-pill" href="mailto:berghazifatimazohrae@gmail.com"><span data-i18n="internship.cta">Échanger avec moi</span> <span aria-hidden="true">↗</span></a>
+      </div>
+    </div>
+
+    <!-- Formation -->
+    <section class="section" id="parcours" aria-labelledby="parcours-title">
+      <div class="wrap">
+        <div class="section-head">
+          <div>
+            <p class="kicker" data-i18n="education.kicker">01 / Formation</p>
+            <h2 id="parcours-title" data-i18n="education.title">Mon parcours académique</h2>
+          </div>
+          <p class="section-lead" data-i18n="education.lead">Un parcours scientifique et technologique, construit autour des mathématiques, de l’ingénierie digitale et de l’intelligence artificielle.</p>
+        </div>
+
+        <ol class="timeline" role="list">
+          <li class="timeline-item">
+            <p class="time" data-i18n="education.engineering.period">2025 — Aujourd’hui</p>
+            <h3 data-i18n="education.engineering.title">Cycle ingénieur · Génie Digital et Intelligence Artificielle en Santé</h3>
+            <p data-i18n="education.engineering.school">SUPTECH-SANTÉ · Université Internationale Bleue, Mohammedia. Deuxième année du cycle ingénieur (2026–2027).</p>
+            <p><strong data-i18n="education.engineering.year1Label">Première année :</strong> <span data-i18n="education.engineering.year1">bases de données, traitement du signal, imagerie médicale et physiologie.</span></p>
+            <p><strong data-i18n="education.engineering.year2Label">Deuxième année :</strong> <span data-i18n="education.engineering.year2">Machine Learning et Data Mining appliqués au médical, traitement d’images médicales et bases de données avancées.</span></p>
+          </li>
+          <li class="timeline-item">
+            <p class="time">2023 — 2025</p>
+            <h3 data-i18n="education.prep.title">Classes préparatoires intégrées</h3>
+            <p data-i18n="education.prep.text">SUPTECH-SANTÉ · Mohammedia. Formation scientifique en mathématiques, physique et bases de l’ingénierie.</p>
+          </li>
+          <li class="timeline-item">
+            <p class="time">2022 — 2023</p>
+            <h3 data-i18n="education.bac.title">Baccalauréat · Sciences Mathématiques A</h3>
+            <p data-i18n="education.bac.text">Maroc.</p>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- Expériences -->
+    <section class="section" id="experiences" aria-labelledby="experiences-title">
+      <div class="wrap">
+        <div class="section-head">
+          <div>
+            <p class="kicker" data-i18n="experience.kicker">02 / Terrain</p>
+            <h2 id="experiences-title" data-i18n="nav.experience">Expériences</h2>
+          </div>
+          <p class="section-lead" data-i18n="experience.lead">Des expériences qui m’ont permis de découvrir les environnements professionnels et les réalités du terrain biomédical.</p>
+        </div>
+
+        <div class="experience-list">
+          <article class="experience-card">
+            <p class="experience-label">
+              <span data-i18n="experience.biomedical.period">Août–septembre 2026</span><br>
+              <span data-i18n="experience.biomedical.place">1 mois · Agdital</span>
+            </p>
+            <div>
+              <h3 data-i18n="experience.biomedical.title">Stage d’observation – Service biomédical</h3>
+              <p data-i18n="experience.biomedical.text">Découverte de l’environnement du service biomédical et observation du suivi des équipements médicaux, des activités de maintenance préventive et corrective, du signalement des pannes et du suivi du matériel.</p>
+            </div>
+          </article>
+          <article class="experience-card">
+            <p class="experience-label" data-i18n="experience.sponsoring.period">2026 — en cours</p>
+            <div>
+              <h3 data-i18n="experience.sponsoring.title">Responsable Sponsoring &amp; Partenariats – Beyond Society</h3>
+              <p data-i18n="experience.sponsoring.text">Contribution à la recherche de partenaires et au suivi des relations partenariales.</p>
+            </div>
+          </article>
+          <article class="experience-card">
+            <p class="experience-label" data-i18n="experience.race.period">2023 et 2024</p>
+            <div>
+              <h3 data-i18n="experience.race.title">Membre organisatrice – Course Internationale de Casablanca</h3>
+              <p data-i18n="experience.race.text">Coordination logistique sur le terrain, gestion d’équipes de bénévoles et communication avec les participants.</p>
+            </div>
+          </article>
+          <article class="experience-card">
+            <p class="experience-label" data-i18n="experience.gitex.period">2024 et 2025</p>
+            <div>
+              <h3 data-i18n="experience.gitex.title">Participante – GITEX Africa, Marrakech</h3>
+              <p data-i18n="experience.gitex.text">Exploration des tendances en IA et en santé numérique, et échanges avec des professionnels et des startups.</p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Projets -->
+    <section class="section" id="projets" aria-labelledby="projets-title">
+      <div class="wrap">
+        <div class="section-head">
+          <div>
+            <p class="kicker" data-i18n="projects.kicker">03 / Réalisations</p>
+            <h2 id="projets-title" data-i18n="projects.title">Projets sélectionnés</h2>
+          </div>
+          <p class="section-lead" data-i18n="projects.lead">Des projets académiques qui mobilisent l’analyse de données, l’intelligence artificielle, le traitement d’images et les systèmes embarqués.</p>
+        </div>
+
+        <div class="filters" role="group" aria-label="Filtrer les projets" data-i18n-attr="aria-label:filter.label">
+          <button class="toolbtn" type="button" data-filter="all" aria-pressed="true" data-i18n="filter.all">Tous</button>
+          <button class="toolbtn" type="button" data-filter="ai" aria-pressed="false" data-i18n="filter.ai">IA et data</button>
+          <button class="toolbtn" type="button" data-filter="imaging" aria-pressed="false" data-i18n="filter.imaging">Imagerie</button>
+          <button class="toolbtn" type="button" data-filter="web" aria-pressed="false" data-i18n="filter.web">Web</button>
+          <button class="toolbtn" type="button" data-filter="embedded" aria-pressed="false" data-i18n="filter.embedded">Embarqué</button>
+        </div>
+
+        <div class="card-grid">
+          <article class="project" data-category="imaging">
+            <div class="project-top">
+              <p class="project-number"><span data-i18n="projects.label">PROJET</span> 01</p>
+              <span class="project-icon" aria-hidden="true">◉</span>
+            </div>
+            <h3 data-i18n="projects.speckle.title">Réduction du speckle dans les images échographiques</h3>
+            <p data-i18n="projects.speckle.text">Étude et comparaison de filtres spatiaux pour réduire le bruit speckle dans des images échographiques de la base BUSI, tout en préservant les détails et les contours anatomiques.</p>
+            <ul class="tags" role="list">
+              <li class="tag">Python</li>
+              <li class="tag">MeVisLab</li>
+              <li class="tag" data-i18n="tags.leeFilter">Filtre de Lee</li>
+              <li class="tag">SSI / CNR</li>
+            </ul>
+            <p class="project-status" data-i18n="projects.status.ongoing">Projet académique · En cours</p>
+          </article>
+
+          <article class="project" data-category="ai">
+            <div class="project-top">
+              <p class="project-number"><span data-i18n="projects.label">PROJET</span> 02</p>
+              <span class="project-icon" aria-hidden="true">✈</span>
+            </div>
+            <h3 data-i18n="projects.flight.title">Flight Prediction Model · East Carmen Airlines</h3>
+            <p data-i18n="projects.flight.text">Conception d’un prototype de prédiction des heures d’arrivée des vols successifs d’un même avion. Le travail comprend l’analyse exploratoire, la préparation des données, la modélisation et l’interprétation des erreurs de prédiction.</p>
+            <ul class="tags" role="list">
+              <li class="tag">Python</li>
+              <li class="tag">Machine Learning</li>
+              <li class="tag">Data Analysis</li>
+            </ul>
+            <p class="project-status" data-i18n="projects.status.ongoing">Projet académique · En cours</p>
+          </article>
+
+          <article class="project" data-category="ai">
+            <div class="project-top">
+              <p class="project-number"><span data-i18n="projects.label">PROJET</span> 03</p>
+              <span class="project-icon" aria-hidden="true">⌁</span>
+            </div>
+            <h3 data-i18n="projects.ecocollecte.title">EcoCollecte · Système expert d’aide à la décision</h3>
+            <p data-i18n="projects.ecocollecte.text">Prototype qui exploite des données IoT simulées et une base de 40 règles métier pour recommander et justifier les priorités de collecte de conteneurs. Réalisé avec une base Google Sheets et un scénario d’inférence dans Make.</p>
+            <ul class="tags" role="list">
+              <li class="tag">Make</li>
+              <li class="tag">Google Sheets</li>
+              <li class="tag" data-i18n="tags.expertSystem">Système expert</li>
+              <li class="tag">IoT</li>
+            </ul>
+            <p class="project-status" data-i18n="projects.status.academic">Projet académique</p>
+          </article>
+
+          <article class="project" data-category="web">
+            <div class="project-top">
+              <p class="project-number"><span data-i18n="projects.label">PROJET</span> 04</p>
+              <span class="project-icon" aria-hidden="true">⚙</span>
+            </div>
+            <h3 data-i18n="projects.gmao.title">GMAO · Gestion de la maintenance biomédicale</h3>
+            <p data-i18n="projects.gmao.text">Conception d’une application web destinée à organiser le suivi des équipements médicaux, des pannes, des interventions et des opérations de maintenance.</p>
+            <ul class="tags" role="list">
+              <li class="tag" data-i18n="tags.webDevelopment">Développement web</li>
+              <li class="tag" data-i18n="tags.database">Base de données</li>
+              <li class="tag" data-i18n="tags.cmms">GMAO</li>
+            </ul>
+            <p class="project-status" data-i18n="projects.status.academic">Projet académique</p>
+          </article>
+
+          <article class="project" data-category="embedded">
+            <div class="project-top">
+              <p class="project-number"><span data-i18n="projects.label">PROJET</span> 05</p>
+              <span class="project-icon" aria-hidden="true">⌁</span>
+            </div>
+            <h3 data-i18n="projects.glove.title">Gant traducteur de la langue des signes</h3>
+            <p data-i18n="projects.glove.text">Prototype de gant intelligent utilisant des capteurs flex pour détecter les mouvements des doigts et convertir certains gestes en texte.</p>
+            <ul class="tags" role="list">
+              <li class="tag">Arduino Uno</li>
+              <li class="tag">C++</li>
+              <li class="tag" data-i18n="tags.flexSensors">Capteurs flex</li>
+              <li class="tag">LCD</li>
+            </ul>
+            <p class="project-status" data-i18n="projects.status.embedded">Projet académique · Système embarqué</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Compétences -->
+    <section class="section" id="competences" aria-labelledby="competences-title">
+      <div class="wrap">
+        <div class="section-head">
+          <div>
+            <p class="kicker" data-i18n="skills.kicker">04 / Savoir-faire</p>
+            <h2 id="competences-title" data-i18n="nav.skills">Compétences</h2>
+          </div>
+          <p class="section-lead" data-i18n="skills.lead">Outils et technologies mobilisés au cours de ma formation et de mes projets académiques.</p>
+        </div>
+
+        <div class="card-grid">
+          <div class="skill-card">
+            <h3 data-i18n="skills.ai">IA et data</h3>
+            <ul class="tags" role="list">
+              <li class="tag">Python</li>
+              <li class="tag">Pandas</li>
+              <li class="tag">NumPy</li>
+              <li class="tag">Matplotlib</li>
+              <li class="tag">Machine Learning</li>
+              <li class="tag">Data Mining</li>
+            </ul>
+          </div>
+          <div class="skill-card">
+            <h3 data-i18n="skills.development">Développement</h3>
+            <ul class="tags" role="list">
+              <li class="tag">C</li>
+              <li class="tag">C++</li>
+              <li class="tag">JavaScript</li>
+              <li class="tag">PHP</li>
+              <li class="tag">HTML</li>
+              <li class="tag">CSS</li>
+              <li class="tag">Prolog</li>
+            </ul>
+          </div>
+          <div class="skill-card">
+            <h3 data-i18n="skills.databases">Bases de données</h3>
+            <ul class="tags" role="list">
+              <li class="tag">SQL</li>
+              <li class="tag">MySQL</li>
+              <li class="tag">Oracle</li>
+            </ul>
+          </div>
+          <div class="skill-card">
+            <h3 data-i18n="skills.imaging">Signal et imagerie</h3>
+            <ul class="tags" role="list">
+              <li class="tag">MATLAB</li>
+              <li class="tag">MeVisLab</li>
+            </ul>
+          </div>
+          <div class="skill-card">
+            <h3 data-i18n="skills.embedded">Embarqué et conception</h3>
+            <ul class="tags" role="list">
+              <li class="tag">Arduino</li>
+              <li class="tag" data-i18n="tags.sensors">Capteurs</li>
+              <li class="tag">SolidWorks</li>
+            </ul>
+          </div>
+          <div class="skill-card">
+            <h3 data-i18n="skills.tools">Outils</h3>
+            <ul class="tags" role="list">
+              <li class="tag">n8n</li>
+              <li class="tag">Make</li>
+              <li class="tag">Google Sheets</li>
+              <li class="tag">XAMPP</li>
+              <li class="tag" data-i18n="tags.githubBeginner">GitHub (débutant)</li>
+            </ul>
+          </div>
+          <div class="skill-card">
+            <h3>Huawei ICT Academy</h3>
+            <p data-i18n="skills.huawei">Digital Power · AI Basic · AI en santé</p>
+          </div>
+        </div>
+
+        <h3 class="languages-title" data-i18n="languages.title">Langues</h3>
+        <ul class="languages" role="list">
+          <li class="language"><strong data-i18n="languages.arabic">Arabe</strong> <span data-i18n="languages.native">Langue maternelle</span></li>
+          <li class="language"><strong data-i18n="languages.french">Français</strong> <span data-i18n="languages.fluent">Courant</span></li>
+          <li class="language"><strong data-i18n="languages.english">Anglais</strong> <span data-i18n="languages.fluent">Courant</span></li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- Contact -->
+    <section class="section" id="contact" aria-labelledby="contact-title">
+      <div class="wrap">
+        <div class="section-head">
+          <div>
+            <p class="kicker" data-i18n="contact.kicker">05 / Contact</p>
+            <h2 id="contact-title" data-i18n="contact.title">Construisons quelque chose ensemble.</h2>
+          </div>
+          <p class="section-lead" data-i18n="contact.lead">Je suis ouverte aux opportunités de stage, aux projets collaboratifs et aux échanges autour de l’IA, de la data et des technologies numériques.</p>
+        </div>
+
+        <div class="contact-box">
+          <div>
+            <h3 data-i18n="contact.question">Une opportunité ou une idée à partager ?</h3>
+            <p data-i18n="contact.text">N’hésitez pas à me contacter pour discuter d’un stage PFA, d’un projet ou d’une collaboration.</p>
+            <a class="btn btn-primary" href="mailto:berghazifatimazohrae@gmail.com"><span data-i18n="contact.send">M’envoyer un e-mail</span> <span aria-hidden="true">↗</span></a>
+          </div>
+          <address class="contact-links">
+            <a class="contact-link" href="mailto:berghazifatimazohrae@gmail.com"><span class="contact-label" data-i18n="contact.email">Email</span> berghazifatimazohrae@gmail.com</a>
+            <div class="contact-link"><span class="contact-label" data-i18n="contact.locationLabel">Localisation</span> <span data-i18n="contact.location">Mohammedia, Maroc</span></div>
+            <a class="contact-link" href="https://www.linkedin.com/in/fatima-zohrae-berghazi-2354ba2aa/" target="_blank" rel="noopener"><span class="contact-label">LinkedIn</span> <span data-i18n="contact.linkedin">Voir mon profil</span> <span aria-hidden="true">↗</span></a>
+            <a class="contact-link" href="https://github.com/FatimaZohraeBerghazi" target="_blank" rel="noopener"><span class="contact-label">GitHub</span> <span data-i18n="contact.github">Voir mes projets</span> <span aria-hidden="true">↗</span></a>
+          </address>
+        </div>
+
+        <form class="contact-form" id="contactForm" novalidate>
+          <h3 data-i18n="form.title">Écrire un message</h3>
+          <div class="field">
+            <label for="name" data-i18n="form.name">Nom</label>
+            <input id="name" name="name" type="text" autocomplete="name" maxlength="80" required aria-describedby="name-error">
+            <p class="field-error" id="name-error"></p>
+          </div>
+          <div class="field">
+            <label for="email" data-i18n="form.email">E-mail</label>
+            <input id="email" name="email" type="email" autocomplete="email" maxlength="120" dir="ltr" required aria-describedby="email-error">
+            <p class="field-error" id="email-error"></p>
+          </div>
+          <div class="field field-full">
+            <label for="subject" data-i18n="form.subject">Objet</label>
+            <input id="subject" name="subject" type="text" maxlength="120" required aria-describedby="subject-error">
+            <p class="field-error" id="subject-error"></p>
+          </div>
+          <div class="field field-full">
+            <label for="message" data-i18n="form.message">Message</label>
+            <textarea id="message" name="message" rows="5" maxlength="1500" required aria-describedby="message-error"></textarea>
+            <p class="field-error" id="message-error"></p>
+          </div>
+          <div class="form-actions field-full">
+            <button class="btn btn-primary" type="submit" data-i18n="form.submit">Préparer l’e-mail</button>
+            <p class="form-status" id="formStatus" role="status"></p>
+          </div>
+        </form>
+
+        <div class="qr-card">
+          <img src="assets/images/portfolio-qr.png" width="132" height="132" alt="QR code du portfolio" data-i18n-attr="alt:qr.alt">
+          <p data-i18n="qr.caption">Scannez ce code pour ouvrir mon portfolio.</p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Pied de page -->
+  <footer class="wrap footer">
+    <span>© 2026 Fatima Zohrae Berghazi</span>
+    <span data-i18n="hero.role">AI, Data &amp; Ingénierie Digitale</span>
+    <a href="#home"><span data-i18n="footer.top">Retour en haut</span> <span aria-hidden="true">↑</span></a>
+  </footer>
+</body>
+</html>
